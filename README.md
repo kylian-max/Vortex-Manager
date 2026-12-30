@@ -6,7 +6,7 @@
 
 *Pilote tes projets, ton équipe, ton temps et ta comptabilité, directement depuis ton navigateur.*
 
-[Accueil du Wiki](https://github.com/kylian-max/Vortex/wiki/Home) · [Employés](https://github.com/kylian-max/Vortex/wiki/Employ%C3%A9s) · [Paie](https://github.com/kylian-max/Vortex/wiki/Paie) · [Projet](https://github.com/kylian-max/Vortex/wiki/Projet) · [Rendez-vous](https://github.com/kylian-max/Vortex/wiki/Rendez-vous) · [Site web](https://github.com/kylian-max/Vortex/wiki/Site-web) · [Comptable](#les-modules-de-vortex-manager) · [Paramètres](#les-modules-de-vortex-manager)
+[Accueil du Wiki](https://github.com/kylian-max/Vortex-Mangager/wiki/Home) · [Employés](https://github.com/kylian-max/Vortex-Mangager/wiki/Employ%C3%A9s) · [Paie](https://github.com/kylian-max/Vortex-Mangager/wiki/Paie) · [Projet](https://github.com/kylian-max/Vortex-Mangager/wiki/Projet) · [Rendez-vous](https://github.com/kylian-max/Vortex-Mangager/wiki/Rendez-vous) · [Site web](https://github.com/kylian-max/Vortex-Mangager/wiki/Site-web) · [Comptable](#les-modules-de-vortex-manager) · [Paramètres](#les-modules-de-vortex-manager)
 
 </div>
 
