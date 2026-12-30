@@ -6,7 +6,7 @@
 
 *Pilote tes projets, ton équipe, ton temps et ta comptabilité, directement depuis ton navigateur.*
 
-[Accueil du Wiki](https://github.com/Kylian-max/Vortex-Manager/wiki) · [Projets](https://github.com/Kylian-max/Vortex-Manager/wiki/Projets) · [Planning & Temps](https://github.com/Kylian-max/Vortex-Manager/wiki/Planning) · [Équipe & Paie](https://github.com/Kylian-max/Vortex-Manager/wiki/Equipe) · [Comptabilité](https://github.com/Kylian-max/Vortex-Manager/wiki/Comptabilite) · [Copilote IA](https://github.com/Kylian-max/Vortex-Manager/wiki/Copilote) · [Paramètres](https://github.com/Kylian-max/Vortex-Manager/wiki/Parametres)
+[Accueil du Wiki](https://github.com/kylian-max/Vortex/wiki/Home) · [Employés](https://github.com/kylian-max/Vortex/wiki/Employ%C3%A9s) · [Paie](https://github.com/kylian-max/Vortex/wiki/Paie) · [Projet](https://github.com/kylian-max/Vortex/wiki/Projet) · [Rendez-vous](https://github.com/kylian-max/Vortex/wiki/Rendez-vous) · [Site web](https://github.com/kylian-max/Vortex/wiki/Site-web) · [Comptable](#les-modules-de-vortex-manager) · [Paramètres](#les-modules-de-vortex-manager)
 
 </div>
 
@@ -47,4 +47,4 @@ Chaque espace s'ouvre sur une interface claire avec un bouton de création dédi
 > **Télécharger Vortex Manager.**
 >
 > Ouvre l'application directement sur ton ordinateur ou ton téléphone, sans installation complexe :
-> * [Télécharger vortex-manager.html (Dernière version)](https://github.com/Kylian-max/Vortex-Manager/releases/latest)
+> * [Télécharger vortex.html (Dernière version)](https://github.com/Kylian-max/Vortex/releases/tag/V1.1)
